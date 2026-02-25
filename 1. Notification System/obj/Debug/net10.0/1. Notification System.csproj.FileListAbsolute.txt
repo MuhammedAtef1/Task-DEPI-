@@ -1,0 +1,14 @@
+D:\Practicee\1. Notification System\obj\Debug\net10.0\1. Notification System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practicee\1. Notification System\obj\Debug\net10.0\1. Notification System.AssemblyInfoInputs.cache
+D:\Practicee\1. Notification System\obj\Debug\net10.0\1. Notification System.AssemblyInfo.cs
+D:\Practicee\1. Notification System\obj\Debug\net10.0\1. Notification System.csproj.CoreCompileInputs.cache
+D:\Practicee\1. Notification System\bin\Debug\net10.0\1. Notification System.exe
+D:\Practicee\1. Notification System\bin\Debug\net10.0\1. Notification System.deps.json
+D:\Practicee\1. Notification System\bin\Debug\net10.0\1. Notification System.runtimeconfig.json
+D:\Practicee\1. Notification System\bin\Debug\net10.0\1. Notification System.dll
+D:\Practicee\1. Notification System\bin\Debug\net10.0\1. Notification System.pdb
+D:\Practicee\1. Notification System\obj\Debug\net10.0\1. Notification System.dll
+D:\Practicee\1. Notification System\obj\Debug\net10.0\refint\1. Notification System.dll
+D:\Practicee\1. Notification System\obj\Debug\net10.0\1. Notification System.pdb
+D:\Practicee\1. Notification System\obj\Debug\net10.0\1. Notification System.genruntimeconfig.cache
+D:\Practicee\1. Notification System\obj\Debug\net10.0\ref\1. Notification System.dll
